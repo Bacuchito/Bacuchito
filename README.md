@@ -39,6 +39,20 @@ Ich entwickle praxisnahe Webanwendungen und reproduzierbare Infrastrukturen – 
     <th align="left">Links</th>
   </tr>
   <tr>
+    <td><strong>Uptime &amp; Service Monitor</strong></td>
+    <td>
+      Self-hosted HTTP uptime &amp; latency monitor with async probe worker, responsive status dashboard, and Prometheus <code>/metrics</code>.<br/>
+      <sub><em>DE:</em> Selbst gehosteter HTTP-Uptime- und Latenz-Monitor mit Status-Dashboard und Prometheus-Endpunkt.</sub>
+    </td>
+    <td>
+      <code>Python</code> <code>FastAPI</code> <code>PostgreSQL 16</code><br/>
+      <code>Docker Compose</code> <code>Nginx</code> <code>Pytest</code> <code>GitHub Actions</code>
+    </td>
+    <td>
+      <a href="https://github.com/Bacuchito/uptime-monitor">Code</a>
+    </td>
+  </tr>
+  <tr>
     <td><strong>B2 Beruf — Test</strong></td>
     <td>
       Bilingual (ES/RU) exam prep workbench for <em>telc Deutsch-Test für den Beruf B2</em> with evidence quotes, confidence levels, and AI rubric grading for <em>Schreiben</em>.<br/>
@@ -46,7 +60,7 @@ Ich entwickle praxisnahe Webanwendungen und reproduzierbare Infrastrukturen – 
     </td>
     <td>
       <code>HTML/CSS/JS</code> <code>Python</code> <code>Node.js</code><br/>
-      Contract validator (<code>build.py</code>), 95 smoke tests, 52 security checks, 75 design/a11y audits, Firebase rules
+      Contract validator (<code>build.py</code>), 149 smoke tests, 52 security checks, 77 design/a11y audits, Firebase rules
     </td>
     <td>
       <a href="https://github.com/Bacuchito/B2">Code</a><br/>
@@ -71,30 +85,15 @@ Ich entwickle praxisnahe Webanwendungen und reproduzierbare Infrastrukturen – 
   <tr>
     <td><strong>Docker-ts-app</strong></td>
     <td>
-      Containerized TypeScript REST API backed by MySQL, Nginx reverse proxy, Systemd service unit, and Vagrant VM provisioning.<br/>
-      <sub><em>DE:</em> Containerisierte TypeScript-REST-API mit MySQL, Nginx-Reverse-Proxy, Systemd-Unit und Vagrant-Setup.</sub>
+      Containerized TypeScript REST API backed by MySQL 8, Nginx reverse proxy, automated API tests, Systemd unit, and Vagrant VM provisioning.<br/>
+      <sub><em>DE:</em> Containerisierte TypeScript-REST-API mit MySQL 8, Nginx-Reverse-Proxy, API-Tests, Systemd-Unit und Vagrant-Setup.</sub>
     </td>
     <td>
       <code>TypeScript</code> <code>Express</code> <code>MySQL</code><br/>
-      <code>Docker</code> <code>Nginx</code> <code>Vagrant</code> <code>Systemd</code>
+      <code>Docker Compose</code> <code>Nginx</code> <code>CI/CD</code> <code>Vagrant</code>
     </td>
     <td>
       <a href="https://github.com/Bacuchito/Docker-ts-app">Code</a>
-    </td>
-  </tr>
-  <tr>
-    <td><strong>DevOps Capstone &amp; Cloud Monitoring</strong></td>
-    <td>
-      Flask REST microservice &amp; resource monitor with PostgreSQL, Kubernetes manifests, Tekton CD pipeline, and GitHub Actions CI.<br/>
-      <sub><em>DE:</em> Flask-Microservice &amp; System-Monitor mit PostgreSQL, Kubernetes-Manifesten, Tekton-Pipeline und GitHub Actions.</sub>
-    </td>
-    <td>
-      <code>Python</code> <code>Flask</code> <code>PostgreSQL</code><br/>
-      <code>Kubernetes</code> <code>Tekton</code> <code>GitHub Actions</code>
-    </td>
-    <td>
-      <a href="https://github.com/Bacuchito/Devops-capstone-project">Capstone</a><br/>
-      <a href="https://github.com/Bacuchito/Cloud_native_Monitoring">Monitoring</a>
     </td>
   </tr>
 </table>
@@ -106,15 +105,14 @@ Ich entwickle praxisnahe Webanwendungen und reproduzierbare Infrastrukturen – 
 | Area | Tools & Technologies |
 |---|---|
 | **Languages** | `Python` · `TypeScript` · `JavaScript (ES6+)` · `HTML5` · `CSS3` · `Bash / Shell` · `SQL` |
-| **Web & Backend** | `Express.js` · `Flask` · `REST APIs` · `MySQL` · `PostgreSQL` · `Firebase Firestore` |
-| **Infrastructure & DevOps** | `Docker` · `Docker Compose` · `Nginx` · `Linux / Systemd` · `Vagrant` · `Kubernetes (basic)` · `AWS (EC2/ECR/EKS labs)` |
-| **CI/CD & Quality** | `GitHub Actions` · `Tekton` · `pytest` · `flake8` · `Automated Smoke / Security / A11y Audits` |
+| **Web & Backend** | `FastAPI` · `Express.js` · `Flask` · `REST APIs` · `PostgreSQL` · `MySQL` · `Firebase Firestore` |
+| **Infrastructure & DevOps** | `Docker` · `Docker Compose` · `Nginx` · `Linux / Systemd` · `Prometheus /metrics` · `Vagrant` |
+| **CI/CD & Quality** | `GitHub Actions` · `pytest` · `ruff` · `node:test` · `Automated Smoke / Security / A11y Audits` |
 
 ---
 
 ### Currently Building · *Aktuell in Arbeit (2026)*
 
-- **Uptime & Service Monitor:** Self-hosted health & latency monitoring service for my deployed web apps (`Python/TypeScript`, `PostgreSQL`, `Docker Compose`, `GitHub Actions` CI/CD & live status dashboard).
 - **Portfolio Refresh:** Rebuilding [`bacuchito.github.io`](https://bacuchito.github.io/) as a bilingual (EN/DE) engineering portfolio.
 
 ---
