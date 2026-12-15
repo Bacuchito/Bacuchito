@@ -63,8 +63,8 @@ Ich entwickle praxisnahe Webanwendungen und reproduzierbare Infrastrukturen – 
       Contract validator (<code>build.py</code>), 149 smoke tests, 52 security checks, 77 design/a11y audits, Firebase rules
     </td>
     <td>
-      <a href="https://github.com/Bacuchito/uebung-b2">Code</a><br/>
-      <a href="https://bacuchito.github.io/uebung-b2/">Live Demo</a>
+      <a href="https://github.com/Bacuchito/Ubung-b2">Code</a><br/>
+      <a href="https://bacuchito.github.io/Ubung-b2/">Live Demo</a>
     </td>
   </tr>
   <tr>
