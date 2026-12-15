@@ -96,6 +96,20 @@ Ich entwickle praxisnahe Webanwendungen und reproduzierbare Infrastrukturen – 
       <a href="https://github.com/Bacuchito/Docker-ts-app">Code</a>
     </td>
   </tr>
+  <tr>
+    <td><strong>Anime-Play</strong><br/><sub>AnimeRPG Local</sub></td>
+    <td>
+      Local-first AI roleplay platform with a visual-novel interface: user-created worlds, characters, multi-provider streaming chat, lore, memory and character sheets.<br/>
+      <sub><em>DE:</em> Lokale, KI-gestützte Rollenspiel-Plattform im Visual-Novel-Stil: eigene Welten, Charaktere, Multi-Provider-Streaming-Chat, Lore, Gedächtnis und Charakterbögen.</sub>
+    </td>
+    <td>
+      <code>Python</code> <code>FastAPI</code> <code>React</code> <code>SQLite</code><br/>
+      <code>Vite / Tailwind CSS</code> <code>SSE streaming</code> <code>LLM adapters</code> <code>unittest</code> <code>CI</code>
+    </td>
+    <td>
+      <a href="https://github.com/Bacuchito/Anime-Play">Code</a>
+    </td>
+  </tr>
 </table>
 
 ---
