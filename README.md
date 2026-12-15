@@ -53,7 +53,7 @@ Ich entwickle praxisnahe Webanwendungen und reproduzierbare Infrastrukturen – 
     </td>
   </tr>
   <tr>
-    <td><strong>B2 Beruf — Test</strong></td>
+    <td><strong>Übung B2</strong></td>
     <td>
       Bilingual (ES/RU) exam prep workbench for <em>telc Deutsch-Test für den Beruf B2</em> with evidence quotes, confidence levels, and AI rubric grading for <em>Schreiben</em>.<br/>
       <sub><em>DE:</em> Prüfungsplattform für telc B2 Beruf mit Textbelegen und KI-gestützter Schreibbewertung nach offizieller Bewertungsmatrix.</sub>
@@ -63,8 +63,8 @@ Ich entwickle praxisnahe Webanwendungen und reproduzierbare Infrastrukturen – 
       Contract validator (<code>build.py</code>), 149 smoke tests, 52 security checks, 77 design/a11y audits, Firebase rules
     </td>
     <td>
-      <a href="https://github.com/Bacuchito/B2">Code</a><br/>
-      <a href="https://bacuchito.github.io/B2/">Live Demo</a>
+      <a href="https://github.com/Bacuchito/uebung-b2">Code</a><br/>
+      <a href="https://bacuchito.github.io/uebung-b2/">Live Demo</a>
     </td>
   </tr>
   <tr>
