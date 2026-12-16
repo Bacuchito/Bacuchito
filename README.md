@@ -127,12 +127,6 @@ Ich entwickle praxisnahe Webanwendungen und reproduzierbare Infrastrukturen – 
 
 ---
 
-### Currently Building · *Aktuell in Arbeit (2026)*
-
-- **Portfolio Refresh:** Rebuilding [`bacuchito.github.io`](https://bacuchito.github.io/) as a bilingual (EN/DE) engineering portfolio.
-
----
-
 <div align="center">
 
 *Open to **Ausbildung (FIAE / FISI)** and **Junior Developer / DevOps** opportunities in Germany.*  
