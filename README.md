@@ -7,6 +7,7 @@
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-bacuchito.github.io-0f172a?style=for-the-badge&logo=githubpages&logoColor=white)](https://bacuchito.github.io/)
 [![Email](https://img.shields.io/badge/Email-sergiolattke%40gmail.com-2563eb?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sergiolattke@gmail.com)
+[![CV](https://img.shields.io/badge/CV-PDF-1f4e79?style=for-the-badge)](https://bacuchito.github.io/assets/cv/lebenslauf-sergio-lattke.pdf)
 [![Location](https://img.shields.io/badge/Germany-Ausbildung%20%2F%20Junior%20IT-16a34a?style=for-the-badge)](#)
 
 </div>
