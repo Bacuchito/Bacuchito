@@ -17,12 +17,14 @@
 
 **EN:** I build practical web applications and reproducible infrastructure — from zero-dependency static apps with automated testing pipelines to containerized TypeScript/Python services with Nginx and CI/CD. Currently based in Germany and focused on **Ausbildung (*Fachinformatiker für Anwendungsentwicklung / Systemintegration*)** and **Junior IT / DevOps** roles.
 
+- **Languages:** Spanish (native), English (fluent), German (B2)
+
 <details>
 <summary>🇩🇪 <strong>Deutsche Version anzeigen</strong></summary>
 
 Ich entwickle praxisnahe Webanwendungen und reproduzierbare Infrastrukturen – von Zero-Dependency-Web-Apps mit automatisierten Test-Pipelines bis hin zu containerisierten TypeScript-/Python-Services mit Nginx und CI/CD. Aktuell lebe ich in Deutschland und suche eine **Ausbildung zum Fachinformatiker (Anwendungsentwicklung / Systemintegration)** oder eine **Junior-Position** im Bereich Web / DevOps / IT.
 
-- **Sprachen:** Spanisch (Muttersprache), Englisch (fließend), Deutsch (B2-Vorbereitung)
+- **Sprachen:** Spanisch (Muttersprache), Englisch (fließend), Deutsch (B2)
 - **Fokus:** Saubere Architektur, automatisierte Tests, Containerisierung (Docker), CI/CD & Linux
 
 </details>
