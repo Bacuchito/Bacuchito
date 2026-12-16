@@ -43,12 +43,12 @@ Ich entwickle praxisnahe Webanwendungen und reproduzierbare Infrastrukturen – 
   <tr>
     <td><strong>Uptime &amp; Service Monitor</strong></td>
     <td>
-      Self-hosted HTTP uptime &amp; latency monitor with async probe worker, responsive status dashboard, and Prometheus <code>/metrics</code>.<br/>
+      Self-hosted HTTP uptime &amp; latency monitor with an async probe worker, a responsive status dashboard, and Prometheus <code>/metrics</code>.<br/>
       <sub><em>DE:</em> Selbst gehosteter HTTP-Uptime- und Latenz-Monitor mit Status-Dashboard und Prometheus-Endpunkt.</sub>
     </td>
     <td>
       <code>Python</code> <code>FastAPI</code> <code>PostgreSQL 16</code><br/>
-      <code>Docker Compose</code> <code>Nginx</code> <code>Pytest</code> <code>GitHub Actions</code>
+      <code>Docker Compose</code> <code>Nginx</code> <code>pytest</code> <code>GitHub Actions</code>
     </td>
     <td>
       <a href="https://github.com/Bacuchito/uptime-monitor">Code</a>
@@ -57,8 +57,8 @@ Ich entwickle praxisnahe Webanwendungen und reproduzierbare Infrastrukturen – 
   <tr>
     <td><strong>Übung B2</strong></td>
     <td>
-      Bilingual (ES/RU) exam prep workbench for <em>telc Deutsch-Test für den Beruf B2</em> with evidence quotes, confidence levels, and AI rubric grading for <em>Schreiben</em>.<br/>
-      <sub><em>DE:</em> Prüfungsplattform für telc B2 Beruf mit Textbelegen und KI-gestützter Schreibbewertung nach offizieller Bewertungsmatrix.</sub>
+      Bilingual (ES/RU) exam prep workbench for the <em>telc Deutsch-Test für den Beruf B2</em> with evidence quotes, confidence levels, and AI rubric grading for <em>Schreiben</em>.<br/>
+      <sub><em>DE:</em> Prüfungsplattform für den telc Deutsch-Test für den Beruf B2 mit Textbelegen und KI-gestützter Schreibbewertung nach offizieller Bewertungsmatrix.</sub>
     </td>
     <td>
       <code>HTML/CSS/JS</code> <code>Python</code> <code>Node.js</code><br/>
@@ -87,8 +87,8 @@ Ich entwickle praxisnahe Webanwendungen und reproduzierbare Infrastrukturen – 
   <tr>
     <td><strong>Docker-ts-app</strong></td>
     <td>
-      Containerized TypeScript REST API backed by MySQL 8, Nginx reverse proxy, automated API tests, Systemd unit, and Vagrant VM provisioning.<br/>
-      <sub><em>DE:</em> Containerisierte TypeScript-REST-API mit MySQL 8, Nginx-Reverse-Proxy, API-Tests, Systemd-Unit und Vagrant-Setup.</sub>
+      Containerized TypeScript REST API with MySQL 8, an Nginx reverse proxy, automated API tests, a Systemd unit and Vagrant VM provisioning.<br/>
+      <sub><em>DE:</em> Containerisierte TypeScript-REST-API mit MySQL 8, einem Nginx-Reverse-Proxy, API-Tests, einer Systemd-Unit und Vagrant-Setup.</sub>
     </td>
     <td>
       <code>TypeScript</code> <code>Express</code> <code>MySQL</code><br/>
